@@ -42,7 +42,7 @@ To grow as a Data Analyst by developing strong technical skills, creating meanin
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/YOUR-sushma-datahub
+- GitHub: https://github.com/sushma-datahub
 - LinkedIn: https://www.linkedin.com/in/sushma-m-71a355236
 
 ---
